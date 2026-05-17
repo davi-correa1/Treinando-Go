@@ -4,6 +4,11 @@ import "fmt"
 
 func main() {
 
-	fmt.Println("Hello, World!")
+	var age  = 10 
+	var name = "Mario"
+	fmt.Println("He's name:", name )
+	fmt.Println("He's age:", age)
+	prof := "'s a Doctor"
+	fmt.Println(name + prof)
 
 }
